@@ -31,3 +31,5 @@ overlap2d scene exactly as it appears in the editor.
 
 From this point, you can proceed to programming your game logic, and using special methods provided with runtime
 to manipulate the scene. Because it all consists from classical FlxSprite instances it should be as easy as in any regular HaxeFlixel app.
+
+Time to learn some more tricks by visiting [[Navigating Items]] page.
