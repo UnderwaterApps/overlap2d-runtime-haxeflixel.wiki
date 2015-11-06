@@ -33,4 +33,4 @@ In order to get all items containing a tag (get all cars on the root element)
     var result: Array<FlxSprite> = sl.getRoot().findChildrenByTag("cars");
 ```
 
-** Note: This method do not go recursively in depth, and only search in upper level of group.
+Note: This method does not go recursively in depth, and only search in upper level of group.
