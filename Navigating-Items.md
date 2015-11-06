@@ -13,7 +13,8 @@ If you have an item on scene that has id "foo" you need this code to retrieve it
 If you have an item with id "foo" inside a composite called "bar":
 
 ```as3
-    var foo: FlxSprite = sl.getRoot().getChild("bar").getChild("foo").getFlxSprite();
+    var foo: FlxSprite = sl.getRoot().getChild("bar").
+                                      getChild("foo").getFlxSprite();
 ```
 
 Besides identifiers you can also set several tags to an item, that is essentially an array of strings. 
