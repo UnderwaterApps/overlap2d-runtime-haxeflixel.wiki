@@ -2,7 +2,9 @@
 
 This guide assumes that you already have experience with making a simple HelloWorld application using HaxelFlixel,
 if not, check out official:
+
 [Getting Started with HaxeFlixel documentation](http://haxeflixel.com/documentation/getting-started/)
+
 And then come back here.
 
 Make sure you have this runtime added to your haxelib library list by running this command:
