@@ -12,7 +12,7 @@ Make sure you have this runtime added to your haxelib library list by running th
 haxelib git overlap2d https://github.com/UnderwaterApps/overlap2d-runtime-haxeflixel master
 ```
 
-This guide also assumes you have made downloaded the Overlap2D editor, learned how to use it, and made a sample scene with some assets in it. If no - check out [Editor Howto](http://overlap2d.com/getting-started/), and then come back here. (When creating your o2d project, give it size 600x480 and 1pixel per world unit, this is the default configuration of HaxeFlixel HelloWorld template, to makes thing easy for you)
+This guide also assumes you have downloaded the Overlap2D editor, learned how to use it, and made a sample scene with some assets in it. If no - check out [Editor Howto](http://overlap2d.com/getting-started/), and then come back here. (When creating your o2d project, give it size 600x480 and 1pixel per world unit, this is the default configuration of HaxeFlixel HelloWorld template, to makes thing easy for you)
 
 Now that you have both HelloWorld application, and a raeady to export O2D scene, use Export Settings to export your assets into your HaxeFlixel assets folder (make sure to clear it of other things first)
 
