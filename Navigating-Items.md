@@ -27,8 +27,10 @@ In order to check if item contains specific tag:
     }
 ```
 
-In order to get all items containing a tag
+In order to get all items containing a tag (get all cars on the root element)
 
 ```as3
     var result: Array<FlxSprite> = sl.getRoot().findChildrenByTag("cars");
 ```
+
+** Note: This method do not go recursively in depth, and only search in upper level of group.
