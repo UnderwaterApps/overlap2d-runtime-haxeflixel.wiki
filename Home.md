@@ -16,4 +16,4 @@ To get help on this particular runtime, use this wiki as your guide.
 
 This is a small library built on top of [HaxeFlixel](http://haxeflixel.com/), it will let you load assets exported by Overlap2D into memory, and then allow you to render the scene and/or navigate through nested structure of item by using their id's to dynamically program your game logic.
 
-Move on to the Getting Started guide in order to learn how.
+Move on to the[[Getting Started]] guide in order to learn how.
