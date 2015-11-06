@@ -3,7 +3,12 @@
 This guide assumes that you already have experience with making a simple HelloWorld application using HaxelFlixel,
 if not, check out official [Getting Started with HaxeFlixel documentation](http://haxeflixel.com/documentation/getting-started/), and then come back here.
 
-It also assumes you have made downloaded the Overlap2D editor, learned how to use it, and made a sample scene with some assets in it. If no - check out [Editor Howto](http://overlap2d.com/getting-started/), and then come back here. (When creating your o2d project, give it size 600x480 and 1pixel per world unit, this is the default configuration of HaxeFlixel HelloWorld template, to makes thing easy for you)
+Make sure you have this runtime added to your haxelib library list by running this command:
+```
+haxelib git overlap2d https://github.com/UnderwaterApps/overlap2d-runtime-haxeflixel master
+```
+
+This guide also assumes you have made downloaded the Overlap2D editor, learned how to use it, and made a sample scene with some assets in it. If no - check out [Editor Howto](http://overlap2d.com/getting-started/), and then come back here. (When creating your o2d project, give it size 600x480 and 1pixel per world unit, this is the default configuration of HaxeFlixel HelloWorld template, to makes thing easy for you)
 
 Now that you have both HelloWorld application, and a raeady to export O2D scene, use Export Settings to export your assets into your HaxeFlixel assets folder (make sure to clear it of other things first)
 
@@ -22,9 +27,3 @@ overlap2d scene exactly as it appears in the editor.
 
 From this point, you can proceed to programming your game logic, and using special methods provided with runtime
 to manipulate the scene. Because it all consists from classical FlxSprite instances it should be as easy as in any regular HaxeFlixel app.
-
-
-
-
-
-
