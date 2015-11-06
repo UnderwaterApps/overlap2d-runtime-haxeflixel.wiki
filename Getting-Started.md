@@ -12,9 +12,9 @@ Awesome, we are ready to go! It's time to render the first scene.
 Go to your MenuState.hx file, and in create method before the super, add the following lines:
 
 ```as3
-    var sl:SceneLoader = new SceneLoader(); // SceneLoader loads your Overlap2D data
-    sl.loadScene("MainScene"); // This loads data for particular scene, MainScene is the default one.
-    add(sl.getRoot()); // This adds root element which is essentially FlxSprite to rendering pipeline.
+    var sl:SceneLoader = new SceneLoader(); //loads your Overlap2D data
+    sl.loadScene("MainScene"); // MainScene is the default scene.
+    add(sl.getRoot()); // FlxSprite root element of scene.
 ```
 
 Now just type in command line "lime test neko" or "lime test flash" to run your application. It should render your
