@@ -7,5 +7,6 @@ later be used in code to affect item behaviour.
 When you have a variable set to an item from the editor, it's easy to retrieve it, given your item has id or tag to find it.
 
 ```as3
-    var carSpeed = Std.parseInt(sl.getRoot().getChild("car").getCoreData().getVar("speed"));
+    var car = sl.getRoot().getChild("car");
+    var carSpeed = Std.parseInt(car.getCoreData().getVar("speed"));
 ```
