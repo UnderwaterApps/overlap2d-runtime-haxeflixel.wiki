@@ -18,14 +18,16 @@ If you have an item with id "foo" inside a composite called "bar":
 
 Besides identifiers you can also set several tags to an item, that is essentially an array of strings. 
 
-In order to get item tags and check if it contains specific tag:
+In order to check if item contains specific tag:
 
 ```as3
-    var
+    if(sl.getRoot().getChild("foo").getCoreData().hasTag("car")) {
+        // Yes foo is a car!
+    }
 ```
 
 In order to get all items containing a tag
 
 ```as3
-    var
+    var result: Array<FlxSprite> = sl.getRoot().findChildrenByTag("cars");
 ```
