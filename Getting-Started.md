@@ -7,9 +7,14 @@ if not, check out official:
 
 And then come back here.
 
-Make sure you have this runtime added to your haxelib library list by running this command:
+Make sure you have this runtime added to your haxelib library list.
+You can either get the lastest developement branch from github which is master:
 ```
 haxelib git overlap2d https://github.com/UnderwaterApps/overlap2d-runtime-haxeflixel master
+```
+or install latest stable release from haxelib
+```
+haxelib install overlap2d
 ```
 
 This guide also assumes you have downloaded the Overlap2D editor, learned how to use it, and made a sample scene with some assets in it. If no - check out [Editor Howto](http://overlap2d.com/getting-started/), and then come back here. (When creating your o2d project, give it size 600x480 and 1pixel per world unit, this is the default configuration of HaxeFlixel HelloWorld template, to makes thing easy for you)
