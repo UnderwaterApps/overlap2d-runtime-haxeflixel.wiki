@@ -1,6 +1,6 @@
 ### Navigating Items
 
-Structure of Overlap2D scene is based on nested groups, meaning you have one root item, that is a group or as we call it "composite", it may contains another simple items like images or animations, and it also may contain another groups. CompositeItem is the class we use for group and it extends FlxSpriteGroup, O2DSprite is the class we use for items and it extends FlxSprite.
+Structure of Overlap2D scene is based on nested groups, meaning you have one root item that is a "group" or as we call it "composite", it may contain another simple items like images or animations, and it also may contain other groups. CompositeItem is the class we use for group and it extends FlxSpriteGroup, O2DSprite is the class we use for items and it extends FlxSprite.
 
 A Nice feature of overlap2D is that you can set things like identifiers or tags to any item, and then later use that to navigate and find scene items you need. 
 
